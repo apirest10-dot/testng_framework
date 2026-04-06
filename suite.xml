@@ -1,0 +1,10 @@
+<suite name ="MrngBatch">
+<test name ="Report">
+<classes>
+<class name ="testCases.FirstTestNGClass">
+</class>
+<!--  <class name ="testCases.SecondTestNgClass">
+</class>-->
+</classes>
+</test>
+</suite>

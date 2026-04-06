@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="14" passed="14" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Login success]]>
+    </line>
+    <line>
+      <![CDATA[Invalid credentials]]>
+    </line>
+    <line>
+      <![CDATA[Invalid credentials]]>
+    </line>
+    <line>
+      <![CDATA[Invalid credentials]]>
+    </line>
+    <line>
+      <![CDATA[Username cannot be empty]]>
+    </line>
+    <line>
+      <![CDATA[Password cannot be empty]]>
+    </line>
+    <line>
+      <![CDATA[Username cannot be empty]]>
+    </line>
+    <line>
+      <![CDATA[Login success]]>
+    </line>
+    <line>
+      <![CDATA[Invalid credentials]]>
+    </line>
+    <line>
+      <![CDATA[Invalid credentials]]>
+    </line>
+    <line>
+      <![CDATA[Invalid credentials]]>
+    </line>
+    <line>
+      <![CDATA[Username cannot be empty]]>
+    </line>
+    <line>
+      <![CDATA[Password cannot be empty]]>
+    </line>
+    <line>
+      <![CDATA[Username cannot be empty]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-04-02T08:30:53 IST" name="CrowssBrowserTesting" finished-at="2026-04-02T08:31:40 IST" duration-ms="46872">
+    <groups>
+    </groups>
+    <test started-at="2026-04-02T08:30:53 IST" name="ChromeTest" finished-at="2026-04-02T08:31:15 IST" duration-ms="21679">
+      <class name="apr2.Cross_Brw_Testing">
+        <test-method is-config="true" signature="beforeTest(java.lang.String)[pri:0, instance:apr2.Cross_Brw_Testing@6150c3ec]" started-at="2026-04-02T08:30:53 IST" name="beforeTest" finished-at="2026-04-02T08:30:55 IST" duration-ms="2268" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method signature="adminlogin(java.lang.String,java.lang.String)[pri:0, instance:apr2.Cross_Brw_Testing@6150c3ec]" started-at="2026-04-02T08:30:55 IST" name="adminlogin" data-provider="dp" finished-at="2026-04-02T08:30:59 IST" duration-ms="3915" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Qedge123!@#]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Login success]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- adminlogin -->
+        <test-method signature="adminlogin(java.lang.String,java.lang.String)[pri:0, instance:apr2.Cross_Brw_Testing@6150c3ec]" started-at="2026-04-02T08:30:59 IST" name="adminlogin" data-provider="dp" finished-at="2026-04-02T08:31:02 IST" duration-ms="2396" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Ranga]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Qedge123!@#]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Invalid credentials]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- adminlogin -->
+        <test-method signature="adminlogin(java.lang.String,java.lang.String)[pri:0, instance:apr2.Cross_Brw_Testing@6150c3ec]" started-at="2026-04-02T08:31:02 IST" name="adminlogin" data-provider="dp" finished-at="2026-04-02T08:31:05 IST" duration-ms="2913" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Qedge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Invalid credentials]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- adminlogin -->
+        <test-method signature="adminlogin(java.lang.String,java.lang.String)[pri:0, instance:apr2.Cross_Brw_Testing@6150c3ec]" started-at="2026-04-02T08:31:05 IST" name="adminlogin" data-provider="dp" finished-at="2026-04-02T08:31:07 IST" duration-ms="2519" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[test]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[qedge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Invalid credentials]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- adminlogin -->
+        <test-method signature="adminlogin(java.lang.String,java.lang.String)[pri:0, instance:apr2.Cross_Brw_Testing@6150c3ec]" started-at="2026-04-02T08:31:07 IST" name="adminlogin" data-provider="dp" finished-at="2026-04-02T08:31:10 IST" duration-ms="2435" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Qedge123!@#]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Username cannot be empty]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- adminlogin -->
+        <test-method signature="adminlogin(java.lang.String,java.lang.String)[pri:0, instance:apr2.Cross_Brw_Testing@6150c3ec]" started-at="2026-04-02T08:31:10 IST" name="adminlogin" data-provider="dp" finished-at="2026-04-02T08:31:12 IST" duration-ms="2610" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Password cannot be empty]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- adminlogin -->
+        <test-method signature="adminlogin(java.lang.String,java.lang.String)[pri:0, instance:apr2.Cross_Brw_Testing@6150c3ec]" started-at="2026-04-02T08:31:12 IST" name="adminlogin" data-provider="dp" finished-at="2026-04-02T08:31:15 IST" duration-ms="2357" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Username cannot be empty]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- adminlogin -->
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:apr2.Cross_Brw_Testing@6150c3ec]" started-at="2026-04-02T08:31:15 IST" name="afterTest" finished-at="2026-04-02T08:31:15 IST" duration-ms="220" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+      </class> <!-- apr2.Cross_Brw_Testing -->
+    </test> <!-- ChromeTest -->
+    <test started-at="2026-04-02T08:31:15 IST" name="FirefoxTest" finished-at="2026-04-02T08:31:40 IST" duration-ms="25108">
+      <class name="apr2.Cross_Brw_Testing">
+        <test-method is-config="true" signature="beforeTest(java.lang.String)[pri:0, instance:apr2.Cross_Brw_Testing@6ad82709]" started-at="2026-04-02T08:31:15 IST" name="beforeTest" finished-at="2026-04-02T08:31:19 IST" duration-ms="4273" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method signature="adminlogin(java.lang.String,java.lang.String)[pri:0, instance:apr2.Cross_Brw_Testing@6ad82709]" started-at="2026-04-02T08:31:19 IST" name="adminlogin" data-provider="dp" finished-at="2026-04-02T08:31:24 IST" duration-ms="4398" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Qedge123!@#]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Login success]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- adminlogin -->
+        <test-method signature="adminlogin(java.lang.String,java.lang.String)[pri:0, instance:apr2.Cross_Brw_Testing@6ad82709]" started-at="2026-04-02T08:31:24 IST" name="adminlogin" data-provider="dp" finished-at="2026-04-02T08:31:26 IST" duration-ms="2765" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Ranga]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Qedge123!@#]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Invalid credentials]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- adminlogin -->
+        <test-method signature="adminlogin(java.lang.String,java.lang.String)[pri:0, instance:apr2.Cross_Brw_Testing@6ad82709]" started-at="2026-04-02T08:31:26 IST" name="adminlogin" data-provider="dp" finished-at="2026-04-02T08:31:29 IST" duration-ms="2895" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Qedge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Invalid credentials]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- adminlogin -->
+        <test-method signature="adminlogin(java.lang.String,java.lang.String)[pri:0, instance:apr2.Cross_Brw_Testing@6ad82709]" started-at="2026-04-02T08:31:29 IST" name="adminlogin" data-provider="dp" finished-at="2026-04-02T08:31:32 IST" duration-ms="2636" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[test]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[qedge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Invalid credentials]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- adminlogin -->
+        <test-method signature="adminlogin(java.lang.String,java.lang.String)[pri:0, instance:apr2.Cross_Brw_Testing@6ad82709]" started-at="2026-04-02T08:31:32 IST" name="adminlogin" data-provider="dp" finished-at="2026-04-02T08:31:34 IST" duration-ms="2428" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Qedge123!@#]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Username cannot be empty]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- adminlogin -->
+        <test-method signature="adminlogin(java.lang.String,java.lang.String)[pri:0, instance:apr2.Cross_Brw_Testing@6ad82709]" started-at="2026-04-02T08:31:34 IST" name="adminlogin" data-provider="dp" finished-at="2026-04-02T08:31:37 IST" duration-ms="2414" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Password cannot be empty]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- adminlogin -->
+        <test-method signature="adminlogin(java.lang.String,java.lang.String)[pri:0, instance:apr2.Cross_Brw_Testing@6ad82709]" started-at="2026-04-02T08:31:37 IST" name="adminlogin" data-provider="dp" finished-at="2026-04-02T08:31:39 IST" duration-ms="2427" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Username cannot be empty]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- adminlogin -->
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:apr2.Cross_Brw_Testing@6ad82709]" started-at="2026-04-02T08:31:39 IST" name="afterTest" finished-at="2026-04-02T08:31:40 IST" duration-ms="863" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+      </class> <!-- apr2.Cross_Brw_Testing -->
+    </test> <!-- FirefoxTest -->
+  </suite> <!-- CrowssBrowserTesting -->
+</testng-results>
